@@ -1,1 +1,14 @@
 @import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'datatables.net-dt';
+
+
+/***table***/
+#states tbody tr:hover{
+    cursor: pointer;
+}
+#detallesEstado .modal-dialog{
+    max-width: 350px;
+} 
+#detallesEstado .modal-body p span{
+    float: right;
+}
